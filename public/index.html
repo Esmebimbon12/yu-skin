@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YU Skin — Tu piel, tu esencia | Tienda Virtual de Cuidado Facial</title>
+  <meta name="description" content="YU Skin: tienda virtual multimarca especializada en productos para el cuidado facial. Limpiadores, tónicos, esencias, sérums, cremas hidratantes, mascarillas y protectores solares.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M32 4 L60 32 L32 60 L4 32 Z' fill='none' stroke='%239C6857' stroke-width='3'/%3E%3Cline x1='22' y1='14' x2='22' y2='50' stroke='%239C6857' stroke-width='2.5'/%3E%3Cline x1='42' y1='14' x2='42' y2='50' stroke='%239C6857' stroke-width='2.5'/%3E%3Cpath d='M25 22 L32 33 L39 22 M32 33 L32 46' fill='none' stroke='%239C6857' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <!-- Barra de anuncio superior -->
+  <div class="announcement-bar">
+    <span>Envío gratis a partir de $899 MXN · Código de bienvenida: <strong>YUSKIN10</strong> (10% dto.) · Atención en CDMX, Edo. Méx. y todo México</span>
+  </div>
+
+  <!-- Encabezado principal -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#/" class="brand-link" aria-label="YU Skin Inicio" id="header-logo"></a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+        <a href="#/" class="nav-link" data-route="/">Inicio</a>
+        <a href="#/catalogo" class="nav-link" data-route="/catalogo">Productos</a>
+        <a href="#/categorias" class="nav-link" data-route="/categorias">Categorías</a>
+        <a href="#/promociones" class="nav-link" data-route="/promociones">Promociones</a>
+        <a href="#/nosotros" class="nav-link" data-route="/nosotros">Nosotros</a>
+        <a href="#/contacto" class="nav-link" data-route="/contacto">Contacto</a>
+        <a href="#/admin" class="nav-link nav-admin hidden" id="nav-admin-link" data-route="/admin">Panel Admin</a>
+      </nav>
+
+      <div class="header-actions">
+        <form class="header-search" id="header-search-form" role="search">
+          <input type="search" id="header-search-input" placeholder="Buscar productos..." aria-label="Buscar productos">
+          <button type="submit" aria-label="Buscar">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          </button>
+        </form>
+
+        <button class="icon-btn" id="account-btn" title="Mi cuenta" aria-label="Mi cuenta">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+          <span class="account-label" id="header-account-label">Cuenta</span>
+        </button>
+
+        <button class="icon-btn cart-btn" id="open-cart-btn" title="Carrito de compras" aria-label="Abrir carrito">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <span class="cart-badge" id="cart-badge">0</span>
+        </button>
+
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Abrir menú">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Contenedor dinámico de vistas -->
+  <main id="app-main" class="app-main"></main>
+
+  <!-- Pie de página -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div id="footer-logo"></div>
+        <p class="footer-slogan">Tu piel, tu esencia</p>
+        <p class="footer-desc">
+          Tienda virtual multimarca especializada en productos para el cuidado facial.
+          Información clara, marcas reconocidas y experiencia sencilla desde cualquier dispositivo.
+        </p>
+      </div>
+      <div>
+        <h4>Explorar</h4>
+        <ul class="footer-links">
+          <li><a href="#/">Inicio</a></li>
+          <li><a href="#/catalogo">Catálogo completo</a></li>
+          <li><a href="#/categorias">Categorías</a></li>
+          <li><a href="#/promociones">Promociones</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>YU Skin</h4>
+        <ul class="footer-links">
+          <li><a href="#/nosotros">Misión, Visión y Marca</a></li>
+          <li><a href="#/contacto">Contacto y Preguntas</a></li>
+          <li><a href="#/cuenta">Mi cuenta y Pedidos</a></li>
+          <li><a href="#/checkout">Proceso de compra</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Políticas</h4>
+        <ul class="footer-links">
+          <li><a href="#/politicas#privacidad">Privacidad</a></li>
+          <li><a href="#/politicas#devoluciones">Devoluciones y reembolsos</a></li>
+          <li><a href="#/politicas#envios">Envíos</a></li>
+          <li><a href="#/politicas#compras">Compras y pagos</a></li>
+          <li><a href="#/politicas">Todas las políticas</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Información importante</h4>
+        <p class="footer-note">
+          Las descripciones presentadas son informativas y se basan en las características generales de cada fabricante.
+          YU Skin no realiza diagnósticos médicos ni garantiza resultados dermatológicos.
+        </p>
+        <p class="footer-note" style="margin-top:8px;">
+          <strong>Pagos:</strong> Módulo preparado para integración con pasarela externa (sin cobros reales activos).
+        </p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>© 2026 YU Skin · Tu piel, tu esencia</span>
+        <span>Proyecto de Tienda Virtual · Cuidado Facial Multimarca</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cajón lateral del carrito -->
+  <div class="drawer-overlay hidden" id="cart-overlay"></div>
+  <aside class="cart-drawer hidden" id="cart-drawer" aria-label="Carrito de compras">
+    <div class="drawer-header">
+      <h3>Tu carrito</h3>
+      <button class="close-btn" id="close-cart-btn" aria-label="Cerrar carrito">&times;</button>
+    </div>
+    <div class="drawer-body" id="cart-drawer-body"></div>
+    <div class="drawer-footer" id="cart-drawer-footer"></div>
+  </aside>
+
+  <!-- Modal de Ficha de Producto -->
+  <div class="modal-overlay hidden" id="product-modal-overlay">
+    <div class="modal-card modal-product" role="dialog" aria-modal="true" id="product-modal-content"></div>
+  </div>
+
+  <!-- Modal de Autenticación (Registro / Inicio de Sesión) -->
+  <div class="modal-overlay hidden" id="auth-modal-overlay">
+    <div class="modal-card modal-auth" role="dialog" aria-modal="true" id="auth-modal-content"></div>
+  </div>
+
+  <!-- Notificaciones Toast -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

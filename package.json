@@ -1,0 +1,14 @@
+{
+  "name": "yu-skin-tienda-virtual",
+  "version": "1.0.0",
+  "description": "YU Skin - Tienda virtual especializada en productos para el cuidado facial (Tu piel, tu esencia)",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/api.test.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
