@@ -1,5 +1,19 @@
 {
   "version": 2,
-  "buildCommand": "echo 'Static build complete'",
-  "outputDirectory": "public"
+  "builds": [
+    {
+      "src": "api/handler.js",
+      "use": "@vercel/node"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/api/(.*)",
+      "dest": "/api/handler.js"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/public/$1"
+    }
+  ]
 }
