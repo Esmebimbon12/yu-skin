@@ -1,0 +1,108 @@
+🚀 YU SKIN - GUÍA RÁPIDA DE DESPLIEGUE
+
+════════════════════════════════════════════════════════════════════════════════
+PASO 1: GENERAR TOKEN DE GITHUB (5 minutos)
+════════════════════════════════════════════════════════════════════════════════
+
+1. Abre en tu navegador:
+   https://github.com/settings/tokens
+
+2. Click en "Generate new token (classic)"
+
+3. Nombre: yu-skin-deploy
+
+4. Selecciona estos permisos:
+   ✅ repo
+   ✅ user
+   ✅ admin:repo_hook
+
+5. Click en "Generate token"
+
+6. COPIA EL TOKEN (no lo compartas con nadie)
+
+════════════════════════════════════════════════════════════════════════════════
+PASO 2: SUBIR A GITHUB (3 minutos)
+════════════════════════════════════════════════════════════════════════════════
+
+Abre PowerShell y ejecuta:
+
+cd c:\Users\esmer\OneDrive\Escritorio\cladia
+
+git push -u origin main
+
+Cuando pida:
+- Usuario: esmeraldaresendiz05-maker
+- Contraseña: Pega el token que copiaste
+
+✅ Verifica en: https://github.com/esmeraldaresendiz05-maker/yu-skin
+
+════════════════════════════════════════════════════════════════════════════════
+PASO 3: DESPLEGAR EN VERCEL (2 minutos)
+════════════════════════════════════════════════════════════════════════════════
+
+1. Ve a https://vercel.com
+
+2. Crea cuenta o inicia sesión (con GitHub es más fácil)
+
+3. Click en "Import Project"
+
+4. Selecciona "GitHub"
+
+5. Autoriza Vercel
+
+6. Busca y selecciona: yu-skin
+
+7. Click en "Deploy"
+
+8. ⏳ Espera 1-2 minutos
+
+9. 🎉 ¡Listo! Vercel te dará tu URL en vivo
+
+════════════════════════════════════════════════════════════════════════════════
+TU URL EN VIVO SERÁ ALGO COMO:
+════════════════════════════════════════════════════════════════════════════════
+
+https://yu-skin-xxx.vercel.app
+
+Puedes compartir esta URL a cualquiera y el sitio estará en vivo! 🌐
+
+════════════════════════════════════════════════════════════════════════════════
+CARACTERÍSTICAS QUE TENDRÁ EN VIVO:
+════════════════════════════════════════════════════════════════════════════════
+
+✨ Diseño ultra-moderno con animaciones
+🎨 Botones mejorados con glow animado
+🗺️ Mapa interactivo de Google (Avenida de las Américas, Ecatepec)
+📱 100% Responsive en móvil, tablet y desktop
+🔥 Efectos visuales premium
+✅ Todas las páginas funcionales:
+   - Inicio
+   - Productos con filtros
+   - Categorías
+   - Contacto con mapa
+   - Admin
+   - Nosotros
+   - Promociones
+
+════════════════════════════════════════════════════════════════════════════════
+SI ALGO SALE MAL:
+════════════════════════════════════════════════════════════════════════════════
+
+❌ "Authentication failed" → Regenera el token
+❌ "Build failed" en Vercel → Revisa los logs en Vercel
+❌ Sitio sin estilos → Espera o limpia cache
+❌ Mapa no aparece → Verifica internet
+
+════════════════════════════════════════════════════════════════════════════════
+PARA FUTURAS ACTUALIZACIONES:
+════════════════════════════════════════════════════════════════════════════════
+
+git add .
+git commit -m "Descripción del cambio"
+git push origin main
+
+¡Vercel redeploy automáticamente!
+
+════════════════════════════════════════════════════════════════════════════════
+
+¡Tu tienda YU Skin estará en vivo en 10 minutos! 🎉✨
