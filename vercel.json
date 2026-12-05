@@ -6,11 +6,27 @@
       "use": "@vercel/static"
     },
     {
+      "src": "api/products.js",
+      "use": "@vercel/node"
+    },
+    {
       "src": "api/handler.js",
       "use": "@vercel/node"
     }
   ],
   "routes": [
+    {
+      "src": "/api/products.*",
+      "dest": "/api/products.js"
+    },
+    {
+      "src": "/api/categories.*",
+      "dest": "/api/products.js"
+    },
+    {
+      "src": "/api/health.*",
+      "dest": "/api/products.js"
+    },
     {
       "src": "/api/(.*)",
       "dest": "/api/handler.js"
